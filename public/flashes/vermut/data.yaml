@@ -1,0 +1,21 @@
+name: Vermut
+tags:
+  - madrid
+  - espanha
+  - colorido
+  - preto e cinza
+price: 130
+size_min:
+  - 5
+  - 6
+size_max:
+  - 7
+  - 8
+description: Com vermelho ou apenas preto e cinza, mesmo preço :)
+translations:
+  en:
+    name: Vermut
+    name_locked: true
+  es:
+    name: Vermut
+    name_locked: true
