@@ -1,0 +1,11 @@
+name: Estrelas de Madrid 2
+tags:
+  - madrid
+  - espanha
+price: 70
+size_min:
+  - 3
+  - 1
+size_max:
+  - 5
+  - 3
