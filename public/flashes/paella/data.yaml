@@ -1,0 +1,19 @@
+name: Paella
+tags:
+  - espanha
+  - madrid
+  - comida
+price: 90
+size_min:
+  - 8
+  - 5
+size_max:
+  - 11
+  - 8
+translations:
+  en:
+    name: Paella
+    name_locked: true
+  es:
+    name: Paella
+    name_locked: true
