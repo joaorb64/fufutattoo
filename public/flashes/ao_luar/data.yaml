@@ -1,0 +1,22 @@
+name: Ao luar
+tags:
+  - gato
+  - noite
+  - lua
+  - estrela
+  - preto
+  - blackwork
+price: 140
+size_min:
+  - 10
+  - 4
+size_max:
+  - 12
+  - 6
+translations:
+  en:
+    name: By moonlight
+    name_locked: true
+  es:
+    name: Bajo la luna
+    name_locked: true

@@ -24,6 +24,9 @@ azul:
 baleia:
   en: [whale]
   es: [ballena]
+blackwork:
+  en: []
+  es: []
 botânico:
   en: [botanical]
   es: [botánico]
@@ -123,6 +126,9 @@ mitologia:
 natureza:
   en: [nature]
   es: [naturaleza]
+noit:
+  en: []
+  es: []
 noite:
   en: [night]
   es: [noche]
