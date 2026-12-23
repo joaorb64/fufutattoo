@@ -1,0 +1,15 @@
+name: Cisne
+tags:
+  - cisne
+  - natureza
+  - fauna
+  - azul
+  - preto e cinza
+price: 130
+size_min:
+  - 8
+  - 8
+size_max:
+  - 11
+  - 11
+description: Pode ser em azul ou preto!
