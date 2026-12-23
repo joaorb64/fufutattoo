@@ -1,0 +1,16 @@
+name: mulher-pássaro (preto)
+tags: []
+price: 130
+size_min:
+  - 5
+  - 11
+size_max:
+  - 7
+  - 11
+translations:
+  en:
+    name: birdwoman
+    name_locked: true
+  es:
+    name: mujer-pájaro
+    name_locked: true
