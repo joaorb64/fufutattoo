@@ -24,6 +24,9 @@ azul:
 baleia:
   en: [whale]
   es: [ballena]
+bird:
+  en: []
+  es: []
 blackwork:
   en: []
   es: []
@@ -129,6 +132,9 @@ mini:
 mitologia:
   en: [mythology]
   es: [mitología]
+mulher:
+  en: []
+  es: []
 natureza:
   en: [nature]
   es: [naturaleza]
@@ -210,6 +216,9 @@ verão:
 vinho:
   en: [wine]
   es: [vino]
+woman:
+  en: []
+  es: []
 zodiaco:
   en: [zodiac]
   es: [zodíaco]
