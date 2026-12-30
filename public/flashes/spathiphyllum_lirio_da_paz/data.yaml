@@ -1,0 +1,19 @@
+name: spathiphyllum (lírio da paz)
+tags:
+  - flor
+  - natureza
+  - preto e cinza
+price: 140
+size_min:
+  - 7
+  - 10
+size_max:
+  - 10
+  - 13
+translations:
+  en:
+    name: spathiphyllum (peace lily)
+    name_locked: true
+  es:
+    name: spathiphyllum (lírio de la paz)
+    name_locked: true
